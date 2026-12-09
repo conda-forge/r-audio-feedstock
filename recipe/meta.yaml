@@ -1,4 +1,4 @@
-{% set version = "0.1-12" %}
+{% set version = "0.1-13" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/audio_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/audio/audio_{{ version }}.tar.gz
-  sha256: bb358725f8758544202ca0da897f773848c9d2440ce2dbcfc76c69e03cae508e
+  sha256: 089cd6c8c35866ec5077a5af2554ecba2f54746805ee5e873aa58edbe23f6221
 
 build:
   number: 0
