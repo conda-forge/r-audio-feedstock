@@ -3,7 +3,7 @@
 
 package:
   name: r-audio
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bb358725f8758544202ca0da897f773848c9d2440ce2dbcfc76c69e03cae508e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
